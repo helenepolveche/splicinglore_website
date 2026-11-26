@@ -126,10 +126,13 @@ function rcalcul(){
 					foreach($cells as $c){
 					//echo "numb_cell = ".$numb_cell."<br />" ;
 						if ($numb_cell == 1){
-							$c2 = str_replace('"', "", $c);
-							$c3 = 100 + (intval($c2*150));
-							$tableResults .= "<td style='background: rgb(0,".$c3.",0);'>".$c2."</td>";
-	
+							$c2 = trim(str_replace('"', "", $c));
+    						if (is_numeric($c2)){
+        						$c3 = 100 + intval((float)$c2 * 150);
+        						$tableResults .= "<td style='background: rgb(0,".$c3.",0);'>".$c2."</td>";
+    						} else {
+        						$tableResults .= "<td style='background: #E0E0E0;'>".$c2."</td>";
+    						}
 						} else if ($c == '"p-value < x / correlate"' || $c == '"p-value = x / correlate"'){
 							$tableResults .= "<td style='background: #729FCF;'>".str_replace('"', "", $c)."</td>" ;
 						} else if ($c == '"p-value < x / anticorrelate"' || $c == '"p-value = x / anticorrelate"') {
