@@ -27,7 +27,13 @@ sudo apt install bedtools
 ```r
 install.packages("tidyverse", lib = "/usr/local/lib/R/site-library", dependencies = T) 
 install.packages("plotly", lib = "/usr/local/lib/R/site-library", dependencies = T) 
-install.packages("htmlwidgets", lib = "/usr/local/lib/R/site-library", dependencies = T) 
+install.packages("htmlwidgets", lib = "/usr/local/lib/R/site-library", dependencies = T)
+
+install.packages("stringi",
+                 lib = "/usr/local/lib/R/site-library",
+                 type = "source",
+                 configure.args = "--disable-icu-bundle",
+                 repos = "https://cloud.r-project.org")
 
  if (!requireNamespace("BiocManager", quietly = TRUE))
    install.packages("BiocManager", lib = "/usr/local/lib/R/site-library", dependencies=T)
