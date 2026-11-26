@@ -44,7 +44,7 @@ install.packages("stringi",
 
 ### Python ( 3.10 )
 ```
-pip3.10 install numpy panda loguru
+pip3.10 install numpy pandas loguru
 pip3.10 install lazyparser statsmodels rich pymysql
 ```
 
