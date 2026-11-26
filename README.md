@@ -23,7 +23,7 @@ sudo apt install build-essential zlib1g-dev libncurses5-dev libgdbm-dev libnss3-
 sudo apt install bedtools
 ```
 
-### R packages ( 4.2 )
+### R packages ( 4.5 )
 ```r
 install.packages("tidyverse", lib = "/usr/local/lib/R/site-library", dependencies = T) 
 install.packages("plotly", lib = "/usr/local/lib/R/site-library", dependencies = T) 
